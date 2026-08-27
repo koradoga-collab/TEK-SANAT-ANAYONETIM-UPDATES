@@ -16,5 +16,11 @@
       <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
       <enclosure url="https://github.com/koradoga-collab/TEK-SANAT-ANAYONETIM-FLUTTER/releases/download/v1.0.0/TEK-SANAT-ANA-YONETIM-macOS-1.0.0.zip" length="35764643" type="application/octet-stream" sparkle:edSignature="JFoQGd60u6Q3b/avBW4oumypPGD0axtHfst50CAGeXOrc9vXXmtbuZldyWRs+4N3lvni6eaBWUJj2lpITeSQDA==" />
     </item>
+    <item>
+      <title>TEK SANAT ANA YÖNETİM 1.0.2</title>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <enclosure url="https://github.com/koradoga-collab/TEK-SANAT-ANAYONETIM-UPDATES/releases/download/v1.0.2/TEK-SANAT-ANA-YONETIM-macOS-1.0.2.zip" length="37507627" type="application/octet-stream" sparkle:edSignature="nj2mKX6l2ucr2Hy3dSK5n+6wO+C3PsbEORRdbBYmwQTKqkswVvjijf7aopXueV4SbArdEt3AYIB6VRek3SeUDg==" />
+    </item>
   </channel>
 </rss>
