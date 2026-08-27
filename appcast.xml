@@ -5,6 +5,12 @@
     <description>TEK SANAT ANA YÖNETİM macOS güncellemeleri</description>
     <language>tr</language>
     <item>
+      <title>TEK SANAT ANA YÖNETİM 1.0.3</title>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <enclosure url="https://github.com/koradoga-collab/TEK-SANAT-ANAYONETIM-UPDATES/releases/download/v1.0.3/TEK-SANAT-ANA-YONETIM-macOS-1.0.3.zip" length="36002660" type="application/octet-stream" sparkle:edSignature="ePk86CLETlq/nKaSDUIc4cu7PsxezfDIyeEFIqcUuehITApZIpmfBV7qJ2es6CqlfBdGoZPKp0j2aFUxxM6JAw==" />
+    </item>
+    <item>
       <title>TEK SANAT ANA YÖNETİM 1.0.1</title>
       <sparkle:version>2</sparkle:version>
       <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
