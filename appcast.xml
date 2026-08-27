@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>TEK SANAT ANA YÖNETİM</title>
+    <description>TEK SANAT ANA YÖNETİM macOS güncellemeleri</description>
+    <language>tr</language>
+    <item>
+      <title>TEK SANAT ANA YÖNETİM 1.0.1</title>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <enclosure url="https://github.com/koradoga-collab/TEK-SANAT-ANAYONETIM-FLUTTER/releases/download/v1.0.1/TEK-SANAT-ANA-YONETIM-macOS-1.0.1.zip" length="35764640" type="application/octet-stream" sparkle:edSignature="NgYWmn72W4ESFNRUO2S7rJF9nnPoW5sfUGPx85L1YO2f97J/oiLF/tfSmyCVln7uq6dnhtbH4qoIZwQJgxcMDQ==" />
+    </item>
+    <item>
+      <title>TEK SANAT ANA YÖNETİM 1.0.0</title>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/koradoga-collab/TEK-SANAT-ANAYONETIM-FLUTTER/releases/download/v1.0.0/TEK-SANAT-ANA-YONETIM-macOS-1.0.0.zip" length="35764643" type="application/octet-stream" sparkle:edSignature="JFoQGd60u6Q3b/avBW4oumypPGD0axtHfst50CAGeXOrc9vXXmtbuZldyWRs+4N3lvni6eaBWUJj2lpITeSQDA==" />
+    </item>
+  </channel>
+</rss>
