@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>TEK SANAT ANA YÖNETİM Windows</title>
+    <description>TEK SANAT ANA YÖNETİM Windows güncellemeleri</description>
+    <language>tr</language>
+    <item>
+      <title>TEK SANAT ANA YÖNETİM 1.0.7</title>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <pubDate>Fri, 28 Aug 2026 09:46:47 GMT</pubDate>
+      <enclosure url="https://github.com/koradoga-collab/TEK-SANAT-ANAYONETIM-UPDATES/releases/download/windows-v1.0.7/TEK-SANAT-ANA-YONETIM-Windows-1.0.7-Setup.exe" length="20995201" type="application/octet-stream" sparkle:os="windows" sparkle:dsaSignature="MEQCICxY87kahou2f4xTe2dAdeXS6yF5G0QWy5ZQhPioeHrfAiAwN8Yk3Hcdr+TlS4Bh7w3PPMgNM63k2iDW/tYmEzm6xA==" />
+    </item>
+  </channel>
+</rss>
